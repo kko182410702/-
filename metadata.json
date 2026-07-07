@@ -1,0 +1,6 @@
+{
+  "name": "잃어버린 고양이를 찾아라!",
+  "description": "귀엽고 밝은 고양이 테마의 5단계 방탈출 게임입니다. 다양한 문제를 풀고 숨어있는 고양이를 구해보세요!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

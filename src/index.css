@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Jua&family=Single+Day&family=Gaegu:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Single Day', 'Jua', 'Gaegu', sans-serif;
+  --font-display: 'Jua', sans-serif;
+  --font-hand: 'Gaegu', sans-serif;
+
+  --color-cat-light-pink: #FFE6F0;
+  --color-cat-pastel-pink: #FFC1D6;
+  --color-cat-lavender: #DCC6FF;
+  --color-cat-lilac: #EBD8FF;
+  --color-cat-cream: #FFF7F0;
+  --color-cat-coral: #FFB6C1;
+  --color-cat-pastel-purple: #BCA0FF;
+  --color-cat-light-lilac: #FADDF0;
+  --color-cat-pale-gray: #CBD4DB;
+  --color-cat-ivory-pink: #FFF0F5;
+  --color-cat-purple-blue: #C9C9FF;
+}
+
+body {
+  background-color: #FFF7F0;
+  color: #4A3E3D;
+  font-family: var(--font-sans);
+}
+
+/* Custom sweet animations & classes */
+.cat-pattern-bg {
+  background-color: #FFF7F0;
+  background-image: radial-gradient(#FFC1D6 1.5px, transparent 1.5px), radial-gradient(#FFC1D6 1.5px, #FFF7F0 1.5px);
+  background-size: 40px 40px;
+  background-position: 0 0, 20px 20px;
+}
+
+.pixel-corners {
+  border-radius: 1.5rem;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF7F0;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFC1D6;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FFB6C1;
+}
